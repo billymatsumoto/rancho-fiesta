@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Lunch plate placeholder</title>
+  <desc id="desc">Stylized illustration of a Mexican lunch plate with rice, beans, and enchiladas.</desc>
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0bc63"/>
+      <stop offset="100%" stop-color="#be5a2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#table)"/>
+  <ellipse cx="600" cy="470" rx="360" ry="250" fill="#fff9ef"/>
+  <ellipse cx="600" cy="470" rx="320" ry="214" fill="#f2e0c3"/>
+  <ellipse cx="440" cy="430" rx="120" ry="92" fill="#d34b39"/>
+  <ellipse cx="560" cy="402" rx="120" ry="92" fill="#d34b39"/>
+  <ellipse cx="510" cy="500" rx="150" ry="102" fill="#d34b39"/>
+  <path d="M356 430c28-38 190-36 218 15-66 34-166 44-218-15z" fill="#f5d38b"/>
+  <path d="M450 501c53-50 185-49 221 18-77 38-173 34-221-18z" fill="#f5d38b"/>
+  <ellipse cx="787" cy="420" rx="110" ry="90" fill="#d19a4a"/>
+  <g fill="#f0c15b">
+    <circle cx="748" cy="398" r="16"/><circle cx="784" cy="370" r="16"/><circle cx="824" cy="414" r="17"/>
+    <circle cx="770" cy="438" r="18"/><circle cx="810" cy="462" r="15"/><circle cx="736" cy="444" r="14"/>
+  </g>
+  <ellipse cx="780" cy="570" rx="118" ry="84" fill="#5b2d1f"/>
+  <g fill="#7d4935">
+    <circle cx="742" cy="550" r="17"/><circle cx="782" cy="530" r="15"/><circle cx="818" cy="561" r="16"/>
+    <circle cx="760" cy="590" r="16"/><circle cx="810" cy="598" r="15"/><circle cx="732" cy="584" r="15"/>
+  </g>
+  <ellipse cx="390" cy="620" rx="88" ry="58" fill="#8fc66f"/>
+  <ellipse cx="535" cy="645" rx="102" ry="56" fill="#c94637"/>
+  <ellipse cx="632" cy="640" rx="62" ry="40" fill="#fff3cf"/>
+</svg>

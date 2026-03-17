@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Taco board placeholder</title>
+  <desc id="desc">Stylized illustration of tacos on a serving board.</desc>
+  <defs>
+    <linearGradient id="boardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4d39d"/>
+      <stop offset="100%" stop-color="#bf6b3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#boardBg)"/>
+  <rect x="160" y="260" width="880" height="360" rx="42" fill="#8a4d30"/>
+  <g>
+    <path d="M330 540c30-108 104-176 190-176 92 0 151 96 163 176z" fill="#f5cb66"/>
+    <path d="M350 520c44-52 113-74 155-74 57 0 104 27 150 74-69 36-240 38-305 0z" fill="#8f351e"/>
+    <path d="M363 478c50 10 85 8 123 0 48-10 90 10 126 48-94 34-194 34-249 0z" fill="#78a85a"/>
+  </g>
+  <g transform="translate(260 26)">
+    <path d="M330 540c30-108 104-176 190-176 92 0 151 96 163 176z" fill="#f5cb66"/>
+    <path d="M350 520c44-52 113-74 155-74 57 0 104 27 150 74-69 36-240 38-305 0z" fill="#8f351e"/>
+    <path d="M363 478c50 10 85 8 123 0 48-10 90 10 126 48-94 34-194 34-249 0z" fill="#78a85a"/>
+  </g>
+  <circle cx="265" cy="306" r="38" fill="#86be63"/>
+  <circle cx="265" cy="306" r="20" fill="#4f7f34"/>
+  <circle cx="942" cy="560" r="48" fill="#fff4d3"/>
+  <circle cx="942" cy="560" r="24" fill="#c94637"/>
+  <circle cx="835" cy="322" r="32" fill="#fff4d3"/>
+  <circle cx="835" cy="322" r="21" fill="#c94637"/>
+</svg>

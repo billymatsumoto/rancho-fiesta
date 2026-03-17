@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Fajitas placeholder</title>
+  <desc id="desc">Stylized illustration of fajitas in a skillet.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a1712"/>
+      <stop offset="100%" stop-color="#6c2f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#night)"/>
+  <ellipse cx="600" cy="490" rx="360" ry="230" fill="#1d1a1b"/>
+  <ellipse cx="600" cy="490" rx="320" ry="194" fill="#2a2627"/>
+  <rect x="880" y="502" width="160" height="36" rx="18" fill="#2d2628"/>
+  <g>
+    <path d="M360 500c36-52 130-96 205-86 86 12 180 78 285 53 66-15 102-55 124-54-27 121-107 214-222 236-161 30-321-43-392-149z" fill="#8c3a24"/>
+    <path d="M370 468c54-14 144 2 221 28 88 30 189 61 286 39-58 97-165 145-292 133-114-11-182-76-215-200z" fill="#c94637"/>
+    <path d="M354 474c85-11 137 28 210 66 92 47 189 47 298 4-52 75-152 121-270 119-120-2-197-62-238-189z" fill="#f0a536"/>
+  </g>
+  <g fill="#8bc15d">
+    <path d="M448 372c41-20 80 12 117 6-30 26-76 28-117-6z"/>
+    <path d="M568 355c47-17 82 20 127 17-39 24-87 25-127-17z"/>
+    <path d="M729 365c40-30 83 3 122-7-21 30-73 42-122 7z"/>
+  </g>
+  <g fill="#f6dc8f">
+    <circle cx="292" cy="242" r="62"/><circle cx="918" cy="228" r="62"/><circle cx="1000" cy="320" r="62"/>
+  </g>
+  <g opacity=".5" fill="#fff3cf">
+    <ellipse cx="480" cy="210" rx="34" ry="66"/><ellipse cx="598" cy="184" rx="36" ry="78"/><ellipse cx="730" cy="212" rx="34" ry="66"/>
+  </g>
+</svg>

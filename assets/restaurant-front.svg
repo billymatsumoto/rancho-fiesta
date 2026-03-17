@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Restaurant exterior placeholder</title>
+  <desc id="desc">Stylized illustration of a warm, colorful restaurant exterior.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd28f"/>
+      <stop offset="48%" stop-color="#f7c177"/>
+      <stop offset="100%" stop-color="#f09359"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7b35a"/>
+      <stop offset="100%" stop-color="#be5a2d"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8f351e"/>
+      <stop offset="100%" stop-color="#5b1d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="175" cy="170" r="90" fill="#fff0bb" opacity=".85"/>
+  <rect y="620" width="1200" height="280" fill="#d27b47"/>
+  <rect y="700" width="1200" height="200" fill="#78452d"/>
+  <rect x="130" y="255" width="940" height="410" rx="36" fill="url(#building)"/>
+  <rect x="100" y="215" width="1000" height="70" rx="28" fill="url(#roof)"/>
+  <rect x="215" y="345" width="190" height="195" rx="22" fill="#43241b"/>
+  <rect x="498" y="345" width="205" height="195" rx="22" fill="#43241b"/>
+  <rect x="795" y="345" width="190" height="195" rx="22" fill="#43241b"/>
+  <rect x="430" y="430" width="120" height="235" rx="16" fill="#341b14"/>
+  <rect x="560" y="430" width="120" height="235" rx="16" fill="#341b14"/>
+  <rect x="220" y="355" width="180" height="175" rx="18" fill="#9fd9d1" opacity=".75"/>
+  <rect x="503" y="355" width="195" height="175" rx="18" fill="#9fd9d1" opacity=".75"/>
+  <rect x="800" y="355" width="180" height="175" rx="18" fill="#9fd9d1" opacity=".75"/>
+  <rect x="335" y="275" width="530" height="86" rx="26" fill="#fff2d6"/>
+  <text x="600" y="329" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#8f351e">Rancho Fiesta</text>
+  <path d="M140 673h920" stroke="#5b1d12" stroke-width="10" stroke-linecap="round" opacity=".4"/>
+  <g>
+    <rect x="78" y="600" width="56" height="94" rx="10" fill="#1f6f61"/>
+    <circle cx="106" cy="586" r="38" fill="#3d9f69"/>
+    <circle cx="78" cy="610" r="26" fill="#43ab72"/>
+    <circle cx="134" cy="614" r="24" fill="#43ab72"/>
+  </g>
+  <g>
+    <rect x="1066" y="600" width="56" height="94" rx="10" fill="#1f6f61"/>
+    <circle cx="1094" cy="586" r="38" fill="#3d9f69"/>
+    <circle cx="1066" cy="610" r="26" fill="#43ab72"/>
+    <circle cx="1122" cy="614" r="24" fill="#43ab72"/>
+  </g>
+  <rect x="330" y="740" width="540" height="58" rx="14" fill="#4b281d" opacity=".35"/>
+</svg>

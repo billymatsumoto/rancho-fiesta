@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Shareable appetizer placeholder</title>
+  <desc id="desc">Stylized illustration of chips, queso, salsa, and guacamole on a table.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e7366"/>
+      <stop offset="100%" stop-color="#083f39"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="600" cy="470" r="260" fill="#faf0e1"/>
+  <circle cx="600" cy="470" r="230" fill="#f2e1c9"/>
+  <circle cx="600" cy="470" r="82" fill="#fff3cf"/>
+  <circle cx="600" cy="470" r="56" fill="#f0b13f"/>
+  <circle cx="420" cy="336" r="78" fill="#fff3cf"/>
+  <circle cx="420" cy="336" r="55" fill="#8ac25b"/>
+  <circle cx="790" cy="338" r="78" fill="#fff3cf"/>
+  <circle cx="790" cy="338" r="55" fill="#c94637"/>
+  <g fill="#f4c766">
+    <path d="M377 520l-146-45 99-112z"/>
+    <path d="M427 626l-152 7 72-128z"/>
+    <path d="M532 694l-140 59 13-146z"/>
+    <path d="M675 705l-100 114-44-140z"/>
+    <path d="M824 665l-31 148-105-102z"/>
+    <path d="M924 564l38 147-136-48z"/>
+    <path d="M963 411l-40 145-95-92z"/>
+    <path d="M887 274l-117 98-10-145z"/>
+    <path d="M716 210l-138 43 42-138z"/>
+    <path d="M521 217l-79 124-55-134z"/>
+  </g>
+  <circle cx="998" cy="190" r="92" fill="#fff3cf" opacity=".95"/>
+  <circle cx="998" cy="190" r="72" fill="#ff8a62"/>
+  <rect x="962" y="46" width="72" height="146" rx="36" fill="#fff3cf" opacity=".3"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Dessert placeholder</title>
+  <desc id="desc">Stylized illustration of churros and dessert.</desc>
+  <defs>
+    <linearGradient id="dessertBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6f2d2c"/>
+      <stop offset="100%" stop-color="#2e1716"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dessertBg)"/>
+  <ellipse cx="600" cy="520" rx="330" ry="210" fill="#fbf3e5"/>
+  <ellipse cx="600" cy="520" rx="290" ry="182" fill="#f3dfc1"/>
+  <g fill="#d09a50">
+    <rect x="410" y="450" width="350" height="48" rx="24" transform="rotate(16 410 450)"/>
+    <rect x="450" y="512" width="318" height="48" rx="24" transform="rotate(-12 450 512)"/>
+    <rect x="395" y="564" width="320" height="48" rx="24" transform="rotate(9 395 564)"/>
+  </g>
+  <g fill="#f1d28a" opacity=".75">
+    <rect x="420" y="462" width="340" height="10" rx="5" transform="rotate(16 420 462)"/>
+    <rect x="458" y="524" width="304" height="10" rx="5" transform="rotate(-12 458 524)"/>
+    <rect x="405" y="576" width="306" height="10" rx="5" transform="rotate(9 405 576)"/>
+  </g>
+  <circle cx="780" cy="430" r="82" fill="#fff8ef"/>
+  <circle cx="780" cy="430" r="58" fill="#fff3cf"/>
+  <path d="M722 422c24-38 96-44 122 8-50 14-88 14-122-8z" fill="#c94637"/>
+  <circle cx="828" cy="346" r="16" fill="#c94637"/>
+  <path d="M835 340c24-22 44-26 66-22-6 28-31 45-66 22z" fill="#86be63"/>
+</svg>
