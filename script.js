@@ -6,6 +6,79 @@ const businessConfig = {
   careersEmail: "",
 };
 
+const menuShowcaseData = [
+  {
+    menuId: "house",
+    tag: "House favorite",
+    title: "Mole chicken",
+    src: "assets/menu-items/mole-chicken.png",
+    alt: "Braised chicken in mole sauce with rice",
+  },
+  {
+    menuId: "starters",
+    tag: "Starter favorite",
+    title: "Street taco",
+    src: "assets/menu-items/al-pastor-taco.png",
+    alt: "Street taco with grilled pork, pineapple, and salsa verde",
+  },
+  {
+    menuId: "chicken",
+    tag: "Chicken favorite",
+    title: "Enchiladas verdes",
+    src: "assets/menu-items/enchiladas-verdes.jpeg",
+    alt: "Enchiladas verdes topped with salsa verde and queso fresco",
+  },
+  {
+    menuId: "veggie",
+    tag: "Veggie-friendly",
+    title: "Chile rellenos",
+    src: "assets/menu-items/chile-rellenos.png",
+    alt: "Chile rellenos with rice and salad",
+  },
+  {
+    menuId: "starters",
+    tag: "Soup favorite",
+    title: "Pozole rojo",
+    src: "assets/menu-items/pozole-rojo.png",
+    alt: "Pozole rojo with hominy, radish, and lime",
+  },
+  {
+    menuId: "house",
+    tag: "Comfort favorite",
+    title: "Tamales",
+    src: "assets/menu-items/tamales.png",
+    alt: "Tamales served with salsa verde",
+  },
+  {
+    menuId: "house",
+    tag: "House favorite",
+    title: "Carnitas",
+    src: "assets/menu-items/carnitas-bowl.png",
+    alt: "Carnitas topped with cilantro, onions, and lime",
+  },
+  {
+    menuId: "steak",
+    tag: "Steak favorite",
+    title: "Carne asada tacos",
+    src: "assets/menu-items/carne-asada-tacos.png",
+    alt: "Carne asada tacos with pico de gallo and guacamole",
+  },
+  {
+    menuId: "starters",
+    tag: "Soup favorite",
+    title: "Tortilla soup",
+    src: "assets/menu-items/tortilla-soup.png",
+    alt: "Tortilla soup topped with avocado, crema, and tortilla strips",
+  },
+  {
+    menuId: "seafood",
+    tag: "Seafood favorite",
+    title: "Ceviche",
+    src: "assets/menu-items/ceviche.jpeg",
+    alt: "Ceviche with white fish, red onion, and peppers",
+  },
+];
+
 const menuData = [
   {
     id: "starters",
@@ -14,8 +87,8 @@ const menuData = [
     title: "Start with something for the table.",
     description: "Queso, guacamole, nachos, and a few easy favorites that get everybody settled in fast.",
     image: {
-      src: "assets/shareables-board.svg",
-      alt: "Illustrated placeholder of chips, queso, and salsa",
+      src: "assets/menu-items/tortilla-soup.png",
+      alt: "Representative Rancho Fiesta starter with tortilla soup toppings",
     },
     feature: {
       badge: "Favorite starter",
@@ -38,8 +111,8 @@ const menuData = [
     title: "Lunch plates that make deciding easy.",
     description: "The kind of numbered lunches regulars already know: quick, filling, and easy to come back for.",
     image: {
-      src: "assets/lunch-plate.svg",
-      alt: "Illustrated placeholder of a lunch plate with rice and enchiladas",
+      src: "assets/menu-items/enchiladas-verdes.jpeg",
+      alt: "Representative Rancho Fiesta lunch plate with enchiladas verdes",
     },
     feature: {
       badge: "Lunch favorite",
@@ -62,8 +135,8 @@ const menuData = [
     title: "The combinations people order by memory.",
     description: "Tacos, enchiladas, burritos, chalupas, and chile rellenos paired up the way longtime customers expect.",
     image: {
-      src: "assets/lunch-plate.svg",
-      alt: "Illustrated placeholder of a combination dinner plate",
+      src: "assets/menu-items/chile-rellenos.png",
+      alt: "Representative Rancho Fiesta combo plate with chile rellenos",
     },
     feature: {
       badge: "Classic pick",
@@ -86,8 +159,8 @@ const menuData = [
     title: "Vegetarian plates that still feel full and satisfying.",
     description: "Dedicated veggie combinations, quesadillas, and fajitas instead of one token option.",
     image: {
-      src: "assets/lunch-plate.svg",
-      alt: "Illustrated placeholder of a vegetarian plate",
+      src: "assets/menu-items/chile-rellenos.png",
+      alt: "Representative Rancho Fiesta plate for vegetarian favorites",
     },
     feature: {
       badge: "Vegetarian pick",
@@ -110,8 +183,8 @@ const menuData = [
     title: "Signature plates with the Rancho Fiesta name on them.",
     description: "This is where the menu opens up with bigger personality, broader flavors, and house specialties people remember.",
     image: {
-      src: "assets/taco-board.svg",
-      alt: "Illustrated placeholder of a Mexican dinner spread",
+      src: "assets/menu-items/carnitas-bowl.png",
+      alt: "Representative Rancho Fiesta house specialty with carnitas",
     },
     feature: {
       badge: "House favorite",
@@ -134,8 +207,8 @@ const menuData = [
     title: "Fajitas that announce themselves the second they land.",
     description: "Steak, chicken, shrimp, and mixed fajitas built for big cravings and bigger tables.",
     image: {
-      src: "assets/skillet-fajitas.svg",
-      alt: "Illustrated placeholder of sizzling fajitas",
+      src: "assets/menu-items/carne-asada-tacos.png",
+      alt: "Representative Rancho Fiesta grilled steak plate for fajita favorites",
     },
     feature: {
       badge: "Most ordered",
@@ -158,8 +231,8 @@ const menuData = [
     title: "Steak plates when you want something heavier.",
     description: "Carne asada, tacos, burritos, and bigger steak-driven dinners for a hungrier crowd.",
     image: {
-      src: "assets/taco-board.svg",
-      alt: "Illustrated placeholder of steak tacos and dinner plates",
+      src: "assets/menu-items/carne-asada-tacos.png",
+      alt: "Representative Rancho Fiesta steak plate with carne asada tacos",
     },
     feature: {
       badge: "Steak favorite",
@@ -182,8 +255,8 @@ const menuData = [
     title: "Chicken favorites people come back for.",
     description: "Comforting, familiar, and full of repeat-order favorites from burritos to enchiladas to rice bowls.",
     image: {
-      src: "assets/lunch-plate.svg",
-      alt: "Illustrated placeholder of chicken enchiladas and rice",
+      src: "assets/menu-items/mole-chicken.png",
+      alt: "Representative Rancho Fiesta chicken plate with mole sauce",
     },
     feature: {
       badge: "Chicken favorite",
@@ -206,8 +279,8 @@ const menuData = [
     title: "Seafood plates with a little extra range.",
     description: "Fish tacos, shrimp enchiladas, and seafood dinners for when tacos and burritos are not the move.",
     image: {
-      src: "assets/taco-board.svg",
-      alt: "Illustrated placeholder of seafood tacos and shrimp plates",
+      src: "assets/menu-items/ceviche.jpeg",
+      alt: "Representative Rancho Fiesta seafood plate with ceviche",
     },
     feature: {
       badge: "Seafood favorite",
@@ -303,6 +376,29 @@ function renderMenuNav(activeId) {
   });
 }
 
+function renderMenuShowcase(activeId) {
+  const showcase = document.getElementById("menu-showcase");
+
+  showcase.innerHTML = menuShowcaseData
+    .map(
+      (entry) => `
+        <button
+          type="button"
+          class="menu-showcase-card${entry.menuId === activeId ? " is-active" : ""}"
+          data-menu-id="${entry.menuId}"
+          aria-pressed="${String(entry.menuId === activeId)}"
+        >
+          <img src="${entry.src}" alt="${entry.alt}" />
+          <span class="menu-showcase-body">
+            <span class="menu-showcase-tag">${entry.tag}</span>
+            <strong>${entry.title}</strong>
+          </span>
+        </button>
+      `
+    )
+    .join("");
+}
+
 function renderMenuStage(activeId) {
   const stage = document.getElementById("menu-stage");
   const section = menuData.find((entry) => entry.id === activeId) || menuData[0];
@@ -310,11 +406,6 @@ function renderMenuStage(activeId) {
   stage.innerHTML = `
     <div class="menu-stage-inner">
       <div class="menu-stage-head">
-        <div class="menu-stage-copy">
-          <span class="menu-sub">${section.label}</span>
-          <h3>${section.title}</h3>
-          <p>${section.description}</p>
-        </div>
         <figure class="menu-feature">
           <img src="${section.image.src}" alt="${section.image.alt}" />
           <figcaption>
@@ -323,6 +414,11 @@ function renderMenuStage(activeId) {
             <p>${section.feature.note}</p>
           </figcaption>
         </figure>
+        <div class="menu-stage-copy">
+          <span class="menu-sub">${section.label}</span>
+          <h3>${section.title}</h3>
+          <p>${section.description}</p>
+        </div>
       </div>
       <div class="menu-grid">
         ${section.items
@@ -346,20 +442,28 @@ function renderMenuStage(activeId) {
 
 function setupMenu() {
   let activeId = menuData[0].id;
+  const showcase = document.getElementById("menu-showcase");
+  const nav = document.getElementById("menu-nav");
 
-  renderMenuNav(activeId);
-  renderMenuStage(activeId);
+  function setActiveMenu(nextId) {
+    activeId = nextId;
+    renderMenuShowcase(activeId);
+    renderMenuNav(activeId);
+    renderMenuStage(activeId);
+  }
 
-  document.getElementById("menu-nav").addEventListener("click", (event) => {
+  function handleSelection(event) {
     const button = event.target.closest("[data-menu-id]");
     if (!button) {
       return;
     }
 
-    activeId = button.dataset.menuId;
-    renderMenuNav(activeId);
-    renderMenuStage(activeId);
-  });
+    setActiveMenu(button.dataset.menuId);
+  }
+
+  setActiveMenu(activeId);
+  showcase.addEventListener("click", handleSelection);
+  nav.addEventListener("click", handleSelection);
 }
 
 function serializeForm(form) {
