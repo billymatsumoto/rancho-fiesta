@@ -429,6 +429,51 @@ function setupReveals() {
   document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
 }
 
+function setupMobileChrome() {
+  const mobileQuery = window.matchMedia("(max-width: 760px)");
+  let lastScrollY = window.scrollY;
+  let ticking = false;
+
+  function syncChrome() {
+    const currentScrollY = window.scrollY;
+    const delta = currentScrollY - lastScrollY;
+
+    if (!mobileQuery.matches || currentScrollY <= 80 || delta < -12) {
+      document.body.classList.remove("mobile-chrome-hidden");
+    } else if (delta > 12) {
+      document.body.classList.add("mobile-chrome-hidden");
+    }
+
+    lastScrollY = currentScrollY;
+    ticking = false;
+  }
+
+  function requestSync() {
+    if (ticking) {
+      return;
+    }
+
+    ticking = true;
+    window.requestAnimationFrame(syncChrome);
+  }
+
+  function resetChrome() {
+    document.body.classList.remove("mobile-chrome-hidden");
+    lastScrollY = window.scrollY;
+  }
+
+  window.addEventListener("scroll", requestSync, { passive: true });
+
+  if (typeof mobileQuery.addEventListener === "function") {
+    mobileQuery.addEventListener("change", resetChrome);
+  } else {
+    mobileQuery.addListener(resetChrome);
+  }
+
+  resetChrome();
+}
+
 setupMenu();
 setupForms();
 setupReveals();
+setupMobileChrome();

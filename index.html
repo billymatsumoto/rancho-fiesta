@@ -21,7 +21,7 @@
       <header class="topbar">
         <div class="container topbar-inner">
           <a class="brand" href="#top" aria-label="Rancho Fiesta home">
-            <span class="brand-mark">RF</span>
+            <img class="brand-logo" src="assets/rancho-fiesta-logo.png" alt="Rancho Fiesta Mexican Grill and Cantina logo" />
             <span class="brand-copy">
               <strong>Rancho Fiesta</strong>
               <small>Mansfield, Ohio</small>
@@ -50,11 +50,20 @@
 
       <main id="top">
         <section class="hero">
-          <div class="hero-backdrop" aria-hidden="true">
-            <div class="sun-disc"></div>
-            <div class="sun-disc sun-disc-small"></div>
+          <div class="hero-media">
+            <div class="hero-media-overlay"></div>
+            <div class="container hero-media-inner">
+              <p class="hero-welcome reveal">Welcome To</p>
+              <h1 class="hero-display reveal">Rancho Fiesta</h1>
+              <p class="hero-kicker reveal">Mexican Grill &amp; Cantina</p>
+              <div class="hero-actions hero-actions-centered reveal">
+                <a class="button button-primary" href="#menu">See the menu</a>
+                <a class="button button-secondary" href="#order">Order takeout now</a>
+              </div>
+            </div>
           </div>
-          <div class="container hero-grid">
+
+          <div class="container hero-grid hero-intro">
             <div class="hero-copy reveal">
               <p class="eyebrow">Family-owned Mexican restaurant on South Trimble Road</p>
               <h1>Not just a meal. A Mansfield ritual with real color.</h1>
@@ -62,10 +71,6 @@
                 Rancho Fiesta has been serving the community for more than 25 years. Lorenzo Sanchez and family built the place around
                 generous plates, fast pickup, and the kind of warmth that turns regulars into extended family.
               </p>
-              <div class="hero-actions">
-                <a class="button button-primary" href="#menu">See the menu</a>
-                <a class="button button-secondary" href="#order">Order takeout now</a>
-              </div>
               <div class="hero-meta">
                 <div>
                   <strong>1360 S Trimble Rd</strong>
@@ -83,20 +88,6 @@
             </div>
 
             <div class="hero-stage reveal">
-              <figure class="hero-gallery panel">
-                <div class="hero-main-photo">
-                  <img src="assets/restaurant-front.svg" alt="Illustrated exterior placeholder for Rancho Fiesta" />
-                </div>
-                <figcaption class="hero-gallery-caption">
-                  <span class="gallery-kicker">South Trimble Road</span>
-                  <strong>Big welcome, bright plates, familiar favorites.</strong>
-                </figcaption>
-                <div class="hero-filmstrip" aria-label="Featured food placeholders">
-                  <img src="assets/shareables-board.svg" alt="Shareable chips, queso, and salsa illustration" />
-                  <img src="assets/skillet-fajitas.svg" alt="Skillet fajitas illustration" />
-                  <img src="assets/dessert-tray.svg" alt="Dessert illustration with churros and ice cream" />
-                </div>
-              </figure>
               <div class="hero-card panel">
                 <p class="eyebrow">The local move</p>
                 <h2>Order by number like the regulars do.</h2>
@@ -469,9 +460,12 @@
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <div>
-            <strong>Rancho Fiesta</strong>
-            <span>1360 S Trimble Rd, Mansfield, OH 44907</span>
+          <div class="footer-brand">
+            <img class="footer-logo" src="assets/rancho-fiesta-logo.png" alt="Rancho Fiesta Mexican Grill and Cantina logo" />
+            <div>
+              <strong>Rancho Fiesta</strong>
+              <span>1360 S Trimble Rd, Mansfield, OH 44907</span>
+            </div>
           </div>
           <div>
             <a href="tel:+14197741744">(419) 774-1744</a>
