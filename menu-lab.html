@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rancho Fiesta Menu Lab</title>
+    <meta
+      name="description"
+      content="Responsive menu concept for Rancho Fiesta inspired by the restaurant's printed menu and built with real food photography."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Bebas+Neue&family=Yellowtail&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="menu-lab.css" />
+  </head>
+  <body class="menu-lab-page">
+    <header class="lab-topbar">
+      <a class="lab-brand" href="index.html" aria-label="Back to Rancho Fiesta home">
+        <img src="assets/rancho-fiesta-logo.png" alt="Rancho Fiesta logo" />
+        <span>
+          <strong>Rancho Fiesta</strong>
+          <small>Menu Lab</small>
+        </span>
+      </a>
+      <nav class="lab-nav" aria-label="Menu sections">
+        <a href="#chicken">Chicken</a>
+        <a href="#tacos">Tacos</a>
+        <a href="#seafood">Seafood</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#desserts">Desserts</a>
+      </nav>
+    </header>
+
+    <main class="lab-main">
+      <section class="lab-hero">
+        <div class="lab-hero-copy">
+          <p class="hero-kicker">Rancho Fiesta Menu</p>
+          <h1>Menu</h1>
+          <p class="hero-text">
+            Chicken plates, tacos, seafood, margaritas and sweet finishes, all laid out with the same bold Rancho Fiesta personality guests
+            already know inside the restaurant.
+          </p>
+          <div class="hero-links">
+            <a href="#tacos">Combination Dinners</a>
+            <a href="#seafood">A La Carte</a>
+            <a href="#drinks">Margaritas</a>
+          </div>
+        </div>
+
+        <div class="hero-stack" aria-hidden="true">
+          <img class="hero-card hero-card-left" src="assets/menu-lab/screens/chicken-page.jpg" alt="" />
+          <img class="hero-card hero-card-center" src="assets/menu-lab/screens/tacos-page.jpg" alt="" />
+          <img class="hero-card hero-card-right" src="assets/menu-lab/screens/seafood-page.jpg" alt="" />
+        </div>
+      </section>
+
+      <section class="menu-board" aria-label="Rancho Fiesta menu concept">
+        <article id="chicken" class="menu-panel menu-panel-chicken">
+          <div class="panel-heading">
+            <p class="panel-script">Pollo</p>
+            <div>
+              <span class="panel-range">61-73</span>
+              <h2>Chicken</h2>
+            </div>
+          </div>
+
+          <div class="panel-layout panel-layout-split">
+            <div class="panel-copy">
+              <ul class="menu-list">
+                <li>
+                  <div class="menu-line"><span>61. Jalisco Special</span><strong>11.49</strong></div>
+                  <p>One chicken burrito and one chicken enchilada topped with lettuce, sour cream, tomatoes and cheese.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>62. Enchiladas Tapatias</span><strong>11.99</strong></div>
+                  <p>Three enchiladas with chicken or beef tips topped with enchilada sauce and cheese. Served with rice and beans.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>63. Yolandas</span><strong>11.99</strong></div>
+                  <p>Three chicken enchiladas topped with enchilada sauce and cheese, served with lettuce, sour cream, tomatoes and rice.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>64. Enchiladas Verdes</span><strong>11.99</strong></div>
+                  <p>Three chicken enchiladas with cheese and green sauce. Served with lettuce, sour cream, tomatoes and rice.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>66. Pollo Fundido</span><strong>11.99</strong></div>
+                  <p>Two flour tortillas deep fried with chicken, topped with sour cream and cheese dip. Served with rice and salad.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>67. Pollo A La Pina</span><strong>12.99</strong></div>
+                  <p>Grilled chicken breast, chorizo and pineapple topped with cheese. Served with rice, lettuce, pico de gallo and tortillas.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>68. Pollo A La Crema</span><strong>13.99</strong></div>
+                  <p>Sliced chicken breast with poblano peppers, mushrooms and a spicy cream sauce. Served with rice and fresh avocado.</p>
+                </li>
+                <li>
+                  <div class="menu-line"><span>72. Pollo Costeno</span><strong>15.49</strong></div>
+                  <p>Grilled chicken and shrimp with pineapple and pico de gallo, topped with cheese. Served with sour cream, rice and beans.</p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="panel-visual panel-visual-chicken">
+              <figure class="photo-card photo-card-large">
+                <img src="assets/menu-lab/food/enchilada-plate.jpeg" alt="Cheesy enchilada plate with rice" />
+                <figcaption>#63 Yolandas</figcaption>
+              </figure>
+              <div class="photo-pair">
+                <figure class="photo-card">
+                  <img src="assets/menu-lab/food/taquitos-plate.png" alt="Crispy rolled tacos with queso on a blue plate" />
+                  <figcaption>#66 Pollo Fundido</figcaption>
+                </figure>
+                <figure class="photo-card">
+                  <img src="assets/menu-lab/food/chimichangas-plate.jpeg" alt="Crispy chimichanga plate with rice and beans" />
+                  <figcaption>#67 House-style chicken plate</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="drinks" class="menu-panel menu-panel-drinks">
+          <div class="panel-heading">
+            <p class="panel-script">Cantina</p>
+            <div>
+              <span class="panel-range">Bar</span>
+              <h2>Margaritas</h2>
+            </div>
+          </div>
+
+          <div class="panel-layout panel-layout-stack">
+            <figure class="photo-card photo-card-tall">
+              <img src="assets/menu-lab/screens/margaritas-page.jpg" alt="Printed Rancho Fiesta margaritas page" />
+            </figure>
+
+            <div class="subsection">
+              <h3>House pours</h3>
+              <ul class="mini-list">
+                <li><span>Texas Margarita</span><strong>Regular / Jumbo / Pitcher</strong></li>
+                <li><span>Rancho Fiesta Margarita</span><strong>Regular / Jumbo / Pitcher</strong></li>
+                <li><span>JV Margarita</span><strong>Jumbo</strong></li>
+                <li><span>Fruit Margaritas &amp; Daiquiris</span><strong>Regular / Jumbo / Pitcher</strong></li>
+              </ul>
+              <p class="sub-copy">Strawberry, pina colada, watermelon, raspberry, blue curacao, mango, peach, banana, guava and passion fruit.</p>
+            </div>
+
+            <div class="subsection">
+              <h3>Liquors / Spirits</h3>
+              <div class="spirits-grid">
+                <p>Rum: Bacardi, Captain Morgan, Malibu</p>
+                <p>Gin: Tanqueray Dry, Seagram's, Barton</p>
+                <p>Whiskey: Maker's Mark, Wild Turkey, Jack Daniels</p>
+                <p>Favorites: Crown Royal Apple, Jameson, J. Walker Red Label</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="tacos" class="menu-panel menu-panel-tacos">
+          <div class="panel-heading">
+            <p class="panel-script">Tacos y Combos</p>
+            <div>
+              <span class="panel-range">56-76</span>
+              <h2>Tacos / Combination Dinners / Vegetarian's Delight</h2>
+            </div>
+          </div>
+
+          <div class="panel-banner">
+            <figure class="photo-card">
+              <img src="assets/menu-items/al-pastor-taco.png" alt="Al pastor taco with pineapple" />
+              <figcaption>Tacos al pastor</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <img src="assets/menu-items/carne-asada-tacos.png" alt="Carne asada tacos with guacamole" />
+              <figcaption>Carne asada tacos</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <img src="assets/menu-lab/food/family-spread.png" alt="Rancho Fiesta family-style taco and dip spread" />
+              <figcaption>Combination dinner table</figcaption>
+            </figure>
+          </div>
+
+          <div class="panel-columns panel-columns-three">
+            <section class="subsection">
+              <h3>Tacos</h3>
+              <ul class="menu-list compact">
+                <li><div class="menu-line"><span>Marinated Chicken Tacos</span><strong>13.29</strong></div></li>
+                <li><div class="menu-line"><span>56. Tacos De Carne Asada</span><strong>13.99</strong></div></li>
+                <li><div class="menu-line"><span>57. Tacos Al Pastor</span><strong>12.99</strong></div></li>
+                <li><div class="menu-line"><span>58. Tacos De Carnitas</span><strong>12.99</strong></div></li>
+                <li><div class="menu-line"><span>Tacos De Birria</span><strong>12.99</strong></div></li>
+                <li><div class="menu-line"><span>75. Tacos De Pescado</span><strong>14.99</strong></div></li>
+                <li><div class="menu-line"><span>76. Tacos De Camarones</span><strong>14.99</strong></div></li>
+              </ul>
+            </section>
+
+            <section class="subsection">
+              <h3>Combination Dinners</h3>
+              <ul class="menu-list compact">
+                <li><div class="menu-line"><span>Combo 1. One Taco, Two Enchiladas &amp; Rice</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Combo 2. One Taco, One Enchilada &amp; One Chalupa</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Combo 3. One Enchilada, One Taco &amp; One Chile Relleno</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Combo 4. Two Tacos, One Enchilada &amp; Beans</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Combo 5. Two Beef Enchiladas, Rice &amp; Beans</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Combo 9. Burrito, Enchilada &amp; Taco</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Combo 12. Enchilada, Beef Burrito &amp; Chile Relleno</span><strong>10.99</strong></div></li>
+                <li><div class="menu-line"><span>18. Combo Chimichanga</span><strong>10.99</strong></div></li>
+              </ul>
+            </section>
+
+            <section class="subsection">
+              <h3>Vegetarian's Delight</h3>
+              <ul class="menu-list compact">
+                <li><div class="menu-line"><span>Veggie 19. Bean Burrito, Cheese Enchilada &amp; Bean Tostada</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Veggie 20. Chalupa, Cheese Enchilada &amp; Beans</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Veggie 21. Bean Burrito, Quesadilla &amp; Chalupa</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Veggie 22. Chile Relleno, Cheese Enchilada, Rice &amp; Beans</span><strong>10.29</strong></div></li>
+                <li><div class="menu-line"><span>Vegetarian Fajitas</span><strong>11.49</strong></div></li>
+                <li><div class="menu-line"><span>Spinach Quesadilla Dinner</span><strong>10.99</strong></div></li>
+                <li><div class="menu-line"><span>Vegetarian Quesadilla Dinner</span><strong>10.99</strong></div></li>
+              </ul>
+            </section>
+          </div>
+        </article>
+
+        <article id="desserts" class="menu-panel menu-panel-desserts">
+          <div class="panel-heading">
+            <p class="panel-script">Dulce</p>
+            <div>
+              <span class="panel-range">Sweet finish</span>
+              <h2>Desserts</h2>
+            </div>
+          </div>
+
+          <div class="panel-layout panel-layout-stack">
+            <figure class="photo-card photo-card-large">
+              <img src="assets/menu-lab/food/fried-ice-cream.png" alt="Fried ice cream dessert in a tortilla bowl" />
+              <figcaption>Fried ice cream</figcaption>
+            </figure>
+
+            <ul class="menu-list">
+              <li>
+                <div class="menu-line"><span>Sopapillas</span><strong>Classic</strong></div>
+                <p>Fried flour tortilla with honey butter, cinnamon and whipped cream. Add ice cream to make it a la mode.</p>
+              </li>
+              <li>
+                <div class="menu-line"><span>Banana Chimichanga</span><strong>House favorite</strong></div>
+                <p>Banana wrapped in a flour tortilla and fried, served with ice cream, cinnamon, caramel, chocolate and whipped cream.</p>
+              </li>
+              <li>
+                <div class="menu-line"><span>Vanilla Ice Cream</span><strong>Simple</strong></div>
+                <p>Finished with cinnamon, chocolate and whipped cream.</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="seafood" class="menu-panel menu-panel-seafood">
+          <div class="panel-heading">
+            <p class="panel-script">Del Mar</p>
+            <div>
+              <span class="panel-range">74-81</span>
+              <h2>Seafood / A La Carte / Soft Drinks</h2>
+            </div>
+          </div>
+
+          <div class="panel-layout panel-layout-seafood">
+            <div class="panel-copy">
+              <section class="subsection">
+                <h3>Seafood</h3>
+                <ul class="menu-list compact">
+                  <li><div class="menu-line"><span>74. Shrimp Enchiladas</span><strong>14.99</strong></div></li>
+                  <li><div class="menu-line"><span>75. Tacos De Pescado</span><strong>15.79</strong></div></li>
+                  <li><div class="menu-line"><span>76. Tacos De Camarones</span><strong>15.99</strong></div></li>
+                  <li><div class="menu-line"><span>78. Shrimp Chimichanga</span><strong>15.99</strong></div></li>
+                  <li><div class="menu-line"><span>80. Arroz Con Camaron</span><strong>15.99</strong></div></li>
+                  <li><div class="menu-line"><span>81. Tilapia San Carlos</span><strong>15.79</strong></div></li>
+                </ul>
+              </section>
+
+              <section class="subsection">
+                <h3>A La Carte</h3>
+                <ul class="menu-list compact">
+                  <li><div class="menu-line"><span>Burritos</span><strong>2.79-3.79</strong></div></li>
+                  <li><div class="menu-line"><span>Enchiladas</span><strong>2.79-3.29</strong></div></li>
+                  <li><div class="menu-line"><span>Tostadas</span><strong>4.29</strong></div></li>
+                  <li><div class="menu-line"><span>Hard Shell Tacos</span><strong>2.49</strong></div></li>
+                  <li><div class="menu-line"><span>Soft Shell Tacos</span><strong>3.19-4.29</strong></div></li>
+                  <li><div class="menu-line"><span>Chalupas / Chile Relleno</span><strong>3.99</strong></div></li>
+                  <li><div class="menu-line"><span>Spanish Rice / Beans</span><strong>2.55</strong></div></li>
+                  <li><div class="menu-line"><span>Extras: Sour Cream, Salsa, Lettuce</span><strong>1.19-1.29</strong></div></li>
+                </ul>
+              </section>
+
+              <section class="subsection">
+                <h3>Soft Drinks</h3>
+                <p class="sub-copy">Coke, Diet Coke, Coke Zero, Sprite, Mr. Pibb, Root Beer, lemonade, iced tea, hot tea, coffee, milk, Jarritos and smoothies.</p>
+                <p class="sub-copy">Flavored iced tea and flavored lemonade also keep the printed-menu spirit alive on this digital version.</p>
+              </section>
+            </div>
+
+            <div class="panel-visual panel-visual-seafood">
+              <figure class="photo-card photo-card-large">
+                <img src="assets/menu-items/ceviche.jpeg" alt="Ceviche with red onion and peppers" />
+                <figcaption>Fresh ceviche energy</figcaption>
+              </figure>
+              <figure class="photo-card">
+                <img src="assets/menu-lab/screens/seafood-page.jpg" alt="Printed Rancho Fiesta seafood page" />
+                <figcaption>Seafood + sides page</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
